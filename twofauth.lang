@@ -1,0 +1,181 @@
+[zh-cn]
+name = "2FAuth"
+auth = "明日晴"
+descript = "面向 TOS 7 的双因素认证管理器。"
+release_note = "9.1.0-1：TOS Docker 正式版。"
+important = "AGPL-3.0，源码：https://github.com/Bubka/2FAuth。 首次打开请创建账户；APP_KEY 首次启动自动生成并保存在 /2fauth/app_key；请备份数据卷。"
+
+[zh-hk]
+name = "2FAuth"
+auth = "明日晴"
+descript = "面向 TOS 7 的双因素认证管理器。"
+release_note = "9.1.0-1：TOS Docker 正式版。"
+important = "AGPL-3.0，源码：https://github.com/Bubka/2FAuth。 首次打开请创建账户；APP_KEY 首次启动自动生成并保存在 /2fauth/app_key；请备份数据卷。"
+
+[en-us]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[ko-kr]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[ja-jp]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[de-de]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[fr-fr]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[it-it]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[es-es]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[hu-hu]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[pl-pl]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[tr-tr]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[ru-ru]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[pt-pt]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[cs-cz]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[da-dk]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[nl-nl]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[nb-no]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[sv-se]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[el-gr]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[ro-ro]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[th-th]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[vi-vn]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[id-id]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[ar-sa]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."
+
+[he-il]
+name = "2FAuth"
+auth = "明日晴"
+descript = "Two-factor authentication manager for TOS 7."
+release_note = "9.1.0-1: TOS Docker release."
+important = "AGPL-3.0 source: https://github.com/Bubka/2FAuth. Create an account on first open; APP_KEY is generated on first start and stored in /2fauth/app_key; back up the data volume."

@@ -1,0 +1,36 @@
+services:
+  twofauth:
+    image: 2fauth/2fauth:9.1.0
+    container_name: twofauth
+    restart: unless-stopped
+    ports:
+      - "18000:8000"
+    user: "1000:1000"
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        if [ ! -s /2fauth/app_key ]; then
+          head -c 32 /dev/urandom | base64 | tr -d '\n' | cut -c1-32 > /2fauth/app_key
+        fi
+        export APP_KEY="$$(cat /2fauth/app_key)"
+        exec /usr/local/bin/entrypoint.sh
+    environment:
+      - "TZ=Asia/Shanghai"
+      - "APP_ENV=production"
+      - "APP_DEBUG=false"
+      - "DB_CONNECTION=sqlite"
+      - "DB_DATABASE=/2fauth/database.sqlite"
+      - "APP_URL=http://localhost:18000"
+    volumes:
+      - "/Volume1/DockerAppData/twofauth/data:/2fauth"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:8000/ || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+x-app-meta:
+  web:
+    port: 18000
+    protocol: http
