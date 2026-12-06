@@ -1,6 +1,6 @@
 # 2FAuth for TOS 7 · Docker application
 
-TOS 7 Docker application package for 2FAuth (package version `9.1.0-1`).
+TOS 7 Docker application package for 2FAuth (package version `9.1.0-2`).
 App Center installs it through DockerEngine and runs the upstream `2fauth/2fauth:9.1.0` image.
 
 ## Package
